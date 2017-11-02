@@ -8,28 +8,43 @@ README](https://github.com/renode/renode/blob/master/README.rst#installation).
 
 # Renode basics
 
-## Running Renode
+## Running from the Contiki-NG tree
 
-To start Renode use the `renode` command.
+To start an example that is provided directly in the Contiki-NG tree, go to
+`contiki-ng/examples/rpl-udp` and run `make renode TARGET=cc2538dk`. This will
+run the `rpl-udp.resc` script in Renode with the binaries built from the sources
+of the rpl-udp example. The script instantiates one virtual server node and one
+virtual client node which run the respective binaries.
+
+If you want to supply a different script, just use:
+
+    make renode TARGET=cc2538dk SCRIPT=<SCRIPT_NAME>
+
+## Running Renode from an arbitrary location
+
+To start Renode just use the `renode` command.
 
 You will see "the Monitor" - the CLI for Renode.
 
-To load a simple two node demo run:
+To load the demo mentioned in the previous section run:
 
-    i @/path/to/contiki-ng/examples/rpl-udp/rpl-udp
+    i @/path/to/contiki-ng/examples/rpl-udp/rpl-udp.resc
 
-This will load the default demo binaries (an RPL client and server).
+This will load the default rpl-udp Contiki-NG demo binaries, provided they
+have been built.
 
-The "@" sign represents a path to a file.
+In Renode, the "@" sign represents a path to a file.
 
-To change one of the binaries edit the script file and add the line:
+To change one of the binaries edit the line in the script file where the binary is set:
 
     $bin=@path_to_your_binary
 
-before the line that includes the script for the particular machine you
-want to change:
+This goes before the line that includes the script for the particular machine
+(which you also might want to change):
 
-    i @cc2538-node
+    i $ORIGIN/cc2538-node
+
+($ORIGIN is the directory where the current script is located)
 
 Please keep in mind that changing the `$bin` variable will affect all
 subsequent machines. However, you can change it many times in one
