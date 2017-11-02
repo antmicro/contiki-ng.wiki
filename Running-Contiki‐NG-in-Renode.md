@@ -1,3 +1,8 @@
+[Renode](http://renode.io) is a virtual development tool for multinode embedded networks (both wired and wireless) enabling a scalable workflow for building effective, tested and secure IoT systems, created by [Antmicro](http://antmicro.com/blog/2017/08/renode-press-release/).
+It can easily be used to run, debug and test your Contiki-NG applications without any changes in the code itself, as if you were running on real hardware - but with more possibilities.
+Renode has been used by various entities including Antmicro and RISE SICS for Contiki-NG development.
+This is a short description how to install Renode and run your Contiki-NG app in the framework.
+
 # Installing Renode
 
 The installation process of the Renode framework depends on the operating
