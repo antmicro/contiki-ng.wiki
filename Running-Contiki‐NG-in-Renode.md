@@ -6,7 +6,7 @@ system. Please use the packages available on [Renode's Github](https://github.co
 The system requirements are described in the [Renode project
 README](https://github.com/renode/renode/blob/master/README.rst#installation).
 
-# Starting Renode
+# Using Renode
 
 ## Running from the Contiki-NG tree
 
@@ -44,7 +44,7 @@ This goes before the line that includes the script for the particular machine
 
     i $ORIGIN/cc2538-node
 
-($ORIGIN is the directory where the current script is located)
+(`$ORIGIN` is the directory where the current script is located)
 
 Please keep in mind that changing the `$bin` variable will affect all
 subsequent machines. However, you can change it many times in one
