@@ -1,7 +1,7 @@
 # Installing Renode
 
 The installation process of the Renode Framework depends on the operating
-system. Please use the packages available on [Renode's Github](https://github.com/renode/renode/releases/latest)
+system. Please use the packages available on [Renode's Github](https://github.com/renode/renode/releases/latest).
 
 The system requirements are described in the [Renode project
 README](https://github.com/renode/renode/blob/master/README.rst#installation).
