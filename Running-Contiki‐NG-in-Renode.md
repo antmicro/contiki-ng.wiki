@@ -47,7 +47,7 @@ To change one of the binaries edit the line in the script file where the binary 
 This goes before the line that includes the script for the particular machine
 (which you also might want to change):
 
-    i $ORIGIN/cc2538-node
+    i $ORIGIN/cc2538-node.resc
 
 (`$ORIGIN` is the directory where the current script is located)
 
