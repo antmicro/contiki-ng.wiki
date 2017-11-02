@@ -1,3 +1,3 @@
-Hey [doc:lalala]
+Hey [link to anchor](#lalala)
 
 # Lalala
