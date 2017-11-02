@@ -12,11 +12,11 @@ README](https://github.com/renode/renode/blob/master/README.rst#installation).
 
 To start Renode use the `renode` command.
 
-You will see "the monitor" - the CLI for Renode.
+You will see "the Monitor" - the CLI for Renode.
 
 To load a simple two node demo run:
 
-    i @scripts/cc2538/cc2538-range-medium-2nodes
+    i @/path/to/contiki-ng/examples/rpl-udp/rpl-udp
 
 This will load the default demo binaries (an RPL client and server).
 
@@ -48,11 +48,11 @@ To quit Renode type:
 ## Machines
 
 In the provided scripts, we use the `mach create` command to create new
-machines. This switches the context in the monitor. All subsequent
+machines. This switches the context in the Monitor. All subsequent
 commands are executed with regard to the current machine.
 
 To change the machine use the `mach set` command. Use a number or the
-name of the machine, e.g. `mach set 1` or `mach set "machine-2"`.
+name of the machine, e.g. `mach set 1` or `mach set "server"`.
 
 All machines can be listed with the `mach` command.
 
@@ -72,8 +72,8 @@ To access a peripheral you have to provide its path. All peripherals are
 registered in `sysbus`, so use `sysbus.uart_b` to access the second UART
 or `sysbus.spi1.ethernet` to access the Ethernet card.
 
-The `using sysbus` command is used in most of the provided demos,
-allowing you to drop the `sysbus.` prefix.
+The `using sysbus` command is commonly used, allowing you to drop the
+`sysbus.` prefix.
 
 ## Peripheral methods
 
@@ -163,8 +163,8 @@ to the wireless medium object, with the name as provided in the command
 
 To attach a radio type: `connector Connect Radio wireless`.
 
-To create a connection with the host machine you can use the native border's
-router capabilities, with the emulated SLIP radio connected via UART to
+To create a connection with the host machine you can use the native border
+router's capabilities, with the emulated SLIP radio connected via UART to
 the host. To connect a UART to the host type:
 
     emulation CreateUartPtyTerminal "slip" "/tmp/test_pts" true
