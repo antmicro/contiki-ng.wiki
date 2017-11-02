@@ -1,15 +1,16 @@
 # Installing Renode
 
-Installation process of the Renode Framework depends on the operating
-system. Please use the packages available on [Renode Github](https://github.com/renode/renode/releases/latest)
+The installation process of the Renode Framework depends on the operating
+system. Please use the packages available on [Renode's Github](https://github.com/renode/renode/releases/latest)
 
 The system requirements are described in the [Renode project
 README](https://github.com/renode/renode/blob/master/README.rst#installation).
+
 # Renode basics
 
 ## Running Renode
 
-To start Renode start `renode` command.
+To start Renode use the `renode` command.
 
 You will see "the monitor" - the CLI for Renode.
 
@@ -31,7 +32,7 @@ want to change:
     i @cc2538-node
 
 Please keep in mind that changing the `$bin` variable will affect all
-subsequent machines. However, you may change it many times in one
+subsequent machines. However, you can change it many times in one
 script.
 
 To start the emulation, run `start` or `s`. Starting a single node
@@ -53,7 +54,7 @@ commands are executed with regard to the current machine.
 To change the machine use the `mach set` command. Use a number or the
 name of the machine, e.g. `mach set 1` or `mach set "machine-2"`.
 
-All machines may be listed with the `mach` command.
+All machines can be listed with the `mach` command.
 
 To clear the current selection use `mach clear`.
 
@@ -63,7 +64,7 @@ to clear the context first.
 
 ## Accessing peripherals
 
-All peripherals are accessible in the monitor, with most of their
+All peripherals are accessible in the Monitor, with most of their
 methods and properties exposed to the user. To list all available
 peripherals use the `peripherals` command.
 
@@ -81,7 +82,7 @@ and properties. The list is automatically generated, so most of the
 accessible members are not designed for the end-user.
 
 On the presented list, for each member type, there is an example of the
-correct monitor syntax.
+correct Monitor syntax.
 
 ## Other commands
 
@@ -106,21 +107,21 @@ set more detailed logging for a file backend and leave only the most
 important information for the console backend. This will often also
 speed up the emulation on slower PCs.
 
-You may log something manually if you want to denote a specific moment
+You can log something manually if you want to denote a specific moment
 in the emulation, using the `log` command.
 
 For debugging purposes, it is recommended to keep trace of the
 application progress. To enable logging of function names type
 `sysbus.cpu LogFunctionNames true`.
 
-You may also log only certain functions, denoted by a prefix. For
+You can also log only certain functions, denoted by a prefix. For
 example, to log all "[uart]()*" and "[rpl]()*" functions, type
 `sysbus.cpu LogFunctionNames true "uart_ rpl_"`.
 
 Please note that logging function names will significantly lower the
 performance of emulation.
 
-For peripherals registered on the system bus, you may log all the
+For peripherals registered on the system bus, you can log all the
 accesses, along with the values written or read from them.
 
 To enable logging for UART, type
@@ -162,7 +163,7 @@ to the wireless medium object, with the name as provided in the command
 
 To attach a radio type: `connector Connect Radio wireless`.
 
-To create a connection with the host machine you may use native border
+To create a connection with the host machine you can use the native border's
 router capabilities, with the emulated SLIP radio connected via UART to
 the host. To connect a UART to the host type:
 
@@ -180,12 +181,12 @@ To connect this interface to the switch type
 ## Wireshark integration
 
 To inspect the traffic in Wireshark, depending on the medium you would
-like to observe, you may run one of the following commands:
+like to observe, you can run one of the following commands:
 
     emulation LogEthernetTraffic
     emulation LogWirelessTraffic
 
-To observe just one interface you may use:
+To observe just one interface you can use:
 
     emulation LogToWireshark wireless sysbus.radio
 
