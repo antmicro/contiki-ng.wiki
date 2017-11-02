@@ -62,4 +62,4 @@ To quit Renode type:
 
 # More information
 
-For more information, visit the Renode documentation
+For more information, visit [the Renode documentation](http://renode.readthedocs.org).
